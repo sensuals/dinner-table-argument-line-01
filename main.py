@@ -9,7 +9,7 @@ the same bytes.
 
 import os
 
-LINE = "Breakfast for dinner is just dinner admitting it lost the day."
+LINE = "Double dipping is sharing with better aim."
 
 
 def main() -> None:

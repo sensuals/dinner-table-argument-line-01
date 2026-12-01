@@ -7,8 +7,8 @@
 A Python program that writes one dinner-table argument line, a single
 sentence stating an unpopular food opinion, to `/output/entry.txt`.
 
-The line argues that breakfast served at dinner is a surrender, the
-kind of opinion a guest blurts out mid-meal and the whole table has to
+The line defends double dipping as sharing with better aim, the kind
+of opinion a guest blurts out mid-meal and the whole table has to
 answer.
 
 ## Run it
