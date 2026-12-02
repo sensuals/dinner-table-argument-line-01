@@ -2,15 +2,15 @@
 """Write the Dinner Table Argument Line entry sentence to entry.txt.
 
 The entry is one plain-text sentence: an unpopular food opinion that
-could start an argument at a dinner table. This revision calls out the
-MSG double standard, fearing the powder while pouring soy sauce over
-everything. Standard library only, no network, deterministic: the
-sentence is a literal and every run writes the same bytes.
+could start an argument at a dinner table. This revision sides with
+the cook's nose over the packet date, the fridge argument every
+household has had. Standard library only, no network, deterministic:
+the sentence is a literal and every run writes the same bytes.
 """
 
 import os
 
-LINE = "You fear MSG but drown everything in soy sauce."
+LINE = "Expiry dates never met your fridge; your nose lives there."
 
 
 def main() -> None:
