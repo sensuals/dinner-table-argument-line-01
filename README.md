@@ -7,9 +7,9 @@
 A Python program that writes one dinner-table argument line, a single
 sentence stating an unpopular food opinion, to `/output/entry.txt`.
 
-The line defends double dipping as sharing with better aim, the kind
-of opinion a guest blurts out mid-meal and the whole table has to
-answer.
+The line calls out the MSG double standard: fearing the powder while
+drowning everything in soy sauce, the kind of accusation a guest
+blurts out mid-meal and the whole table has to answer.
 
 ## Run it
 
